@@ -7,11 +7,19 @@ export default function Project() {
             description: "A full-stack blog application built with Next.js and MySQL.",
             tech: ["Next.js", "MySQL", "Tailwind CSS"],
             github: "https://github.com/Jebarshan-J/Blog_Project",
-            demo: "https://blog-project-omega.vercel.app/",
+            demo: "https://blog-platform-olive-five.vercel.app/",
+        },
+        {
+            title: "Student Management System",
+            image: "/projects/studentregister.png",
+            description: "A CRUD-based student management system built with React and Supabase. It allows users to add, view, update, and delete student records with real-time database integration.",
+            tech: ["React", "Supabase", "JavaScript", "CSS"],
+            github: "https://github.com/Jebarshan-J/StudentRegister",
+            demo: "https://studentregister-supabase.vercel.app/",
         },
     ]
     return <>
-        <section id="project" className="mt-20 py-20">
+        <section id="project" className="mt-20 py-20 flex flex-col gap-4">
             <h1 className="mb-6 text-3xl font-bold">Projects</h1>
             {projects.map((project) => {
                 return (
@@ -22,7 +30,7 @@ export default function Project() {
                             alt={project.title}
                             width={500}
                             height={250}
-                            className="rounded-lg"
+                            className="rounded-lg w-full object-cover"
                         />
                         <h3 className="text-xl font-bold mb-2 text-white">{project.title}</h3>
                         <p className="text-gray-300">{project.description}</p>
@@ -38,7 +46,7 @@ export default function Project() {
                             {project.demo && (
                                 <a href={project.demo} target="_blank"
                                     className="rounded-lg border border-blue-600 px-4 py-2 text-blue-400 transition hover:bg-blue-600 hover:text-white">
-                                Live Demo
+                                    Live Demo
                                 </a>
                             )}
                         </div>
