@@ -103,10 +103,7 @@ http://localhost:3000
 * 💼 LinkedIn: https://linkedin.com/in/jebarshanj
 * 🐙 GitHub: [https://github.com/](https://github.com/Jebarshan-J)[Jebarshan-J](https://github.com/Jebarshan-J)
 
-## 📄 License
-
-This project is open source and available under the MIT License.
 
 ---
 
-⭐ If you like this project, consider giving it a star!
+⭐ If you enjoyed exploring this project, consider giving it a star. Thanks for visiting!
