@@ -6,7 +6,7 @@ export default function Hero() {
                 <h1 className="text-5xl font-bold">Hi, I'm Jebarshan</h1>
 
                 <p className="mt-4 text-xl text-gray-600">
-                    Full Stack Developer
+                    Junior Software Developer
                 </p>
 
                 <div className="mt-8 flex gap-4">
